@@ -1,0 +1,1 @@
+export function Button({children,onClick,variant='default',className=''}){const cls=variant==='ghost'?'btn-ghost':'btn';return <button onClick={onClick} className={cls+` ${className}`}>{children}</button>}
